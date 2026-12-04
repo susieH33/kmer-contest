@@ -1,5 +1,4 @@
 def count_kmers(text: str, k: int) -> dict[str, int]:
-   def count_kmers(text: str, k: int) -> dict[str, int]:
     i = 0
     counts = {}
     while i<len(text)-k+1:
