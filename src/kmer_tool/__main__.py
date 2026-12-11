@@ -17,7 +17,7 @@ def main():
         parser.error("k must be positive")
 
     # init empty array
-    counts = [0] * 4**args.k
+    counts = {}
 
     # Read fastq
     with gzip.open(args.input, "rt") as handle:
