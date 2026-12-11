@@ -36,7 +36,7 @@ def main():
             if set(seq) - set("ACGTN"):
                 exit("input must contain uppercase A/C/G/T, N, and whitespace only")
 
-            print(f"ID: {header[1:]} | Length: {len(seq)}")
+            #print(f"ID: {header[1:]} | Length: {len(seq)}")
             for segment in seq.split("N"):
                 if len(segment) >= args.k:
                     counts = count_kmers(segment, args.k, counts)
@@ -45,7 +45,7 @@ def main():
             header = handle.readline().strip()
 
     # You probably don't want to print them! Think about what we want to do with these counts.
-    #print(counts)
+    print(counts)
 
 
 if __name__ == "__main__":
