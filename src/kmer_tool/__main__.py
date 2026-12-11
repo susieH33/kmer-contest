@@ -39,7 +39,7 @@ def main():
             #print(f"ID: {header[1:]} | Length: {len(seq)}")
             for segment in seq.split("N"):
                 if len(segment) >= args.k:
-                    counts = count_kmers(segment, args.k, counts)
+                    counts = count_kmers(segment, args.k)
 
             # read the next line
             header = handle.readline().strip()
