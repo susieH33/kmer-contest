@@ -16,7 +16,7 @@ def main():
     if args.k < 1:
         parser.error("k must be positive")
 
-    # init empty array
+    # init empty dictionary
     counts = {}
 
     # Read fastq
@@ -45,7 +45,9 @@ def main():
             header = handle.readline().strip()
 
     # You probably don't want to print them! Think about what we want to do with these counts.
-    print(counts)
+    for kmers in counts.keys():
+        print(kmers + " : "+counts[kmers])
+    #print(counts)
 
 
 if __name__ == "__main__":
