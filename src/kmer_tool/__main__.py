@@ -23,12 +23,12 @@ def main():
     with gzip.open(args.input, "rt") as handle:
         # Read first line
         header = handle.readline().strip()
-        print (header)
 
         # While there is more data to process
         while header:
             # first line is sequence, which we need
             seq = handle.readline().strip()
+            print(seq)
             # then skip a plus sign
             handle.readline()
             # then skip the scores
