@@ -37,15 +37,15 @@ def main():
                 exit("input must contain uppercase A/C/G/T, N, and whitespace only")
 
             #print(f"ID: {header[1:]} | Length: {len(seq)}")
-            for segment in seq.split("N"):
-                if len(segment) >= args.k:
-                    counts = count_kmers(segment, args.k, counts)
+            
+            counts = count_kmers(seq, args.k)
 
             # read the next line
             header = handle.readline().strip()
 
     # You probably don't want to print them! Think about what we want to do with these counts.
-    print(json.dumps(counts))
+    for kmers in counts.keys():
+        print(kmers + " : "+counts[kmers])
     #print(counts)
 
 
