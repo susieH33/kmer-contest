@@ -8,6 +8,7 @@ from .counter import count_kmers
 
 
 def main():
+    print("MEOW")
     parser = argparse.ArgumentParser(description="Count overlapping DNA k-mers")
     parser.add_argument("--input", required=True, type=Path)
     parser.add_argument("--k", required=True, type=int)
