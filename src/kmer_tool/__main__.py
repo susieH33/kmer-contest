@@ -45,8 +45,7 @@ def main():
             header = handle.readline().strip()
 
     # You probably don't want to print them! Think about what we want to do with these counts.
-    for kmers in counts.keys():
-        print(kmers + " : "+counts[kmers])
+    print(json.dumps(counts))
     #print(counts)
 
 
