@@ -28,7 +28,6 @@ def main():
         while header:
             # first line is sequence, which we need
             seq = handle.readline().strip()
-            print(seq)
             # then skip a plus sign
             handle.readline()
             # then skip the scores
@@ -37,7 +36,7 @@ def main():
             if set(seq) - set("ACGTN"):
                 exit("input must contain uppercase A/C/G/T, N, and whitespace only")
 
-            #print(f"ID: {header[1:]} | Length: {len(seq)}")
+            print(f"ID: {header[1:]} | Length: {len(seq)}")
             for segment in seq.split("N"):
                 if len(segment) >= args.k:
                     counts = count_kmers(segment, args.k, counts)
