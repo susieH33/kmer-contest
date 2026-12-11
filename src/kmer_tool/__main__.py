@@ -23,6 +23,7 @@ def main():
     with gzip.open(args.input, "rt") as handle:
         # Read first line
         header = handle.readline().strip()
+        print (header)
 
         # While there is more data to process
         while header:
