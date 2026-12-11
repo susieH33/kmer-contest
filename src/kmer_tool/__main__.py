@@ -40,13 +40,14 @@ def main():
             for segment in seq.split("N"):
                 if len(segment) >= args.k:
                     counts = count_kmers(segment, args.k)
+                    print(counts)
 
             # read the next line
             header = handle.readline().strip()
 
     # You probably don't want to print them! Think about what we want to do with these counts.
    
-    print(counts)
+    #print(counts)
 
 
 if __name__ == "__main__":
